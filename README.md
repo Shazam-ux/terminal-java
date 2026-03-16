@@ -1,18 +1,32 @@
-## Getting Started
+# Terminal de Piadas (Java + MySQL)
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+Projeto de terminal feito em Java que permite:
 
-## Folder Structure
+- mostrar piadas aleatórias
+- enviar sugestões de piadas
+- sistema de aprovação de piadas
+- integração com MySQL
+- cores no terminal usando Jansi
 
-The workspace contains two folders by default, where:
+## Tecnologias usadas
 
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
+- Java
+- MySQL
+- JDBC
+- Jansi
 
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
+## Como rodar
 
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
+1. Clone o repositório
 
-## Dependency Management
+git clone LINK_DO_REPO
 
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+2. Configure o banco de dados
+
+Copie o arquivo de exemplo:
+
+cp db.properties.example db.properties
+
+Depois edite com suas credenciais do MySQL.
+
+3. Compile e execute o projeto.
