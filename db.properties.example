@@ -1,0 +1,4 @@
+db.url1=jdbc:mysql://localhost:3306/sugestao_piada
+db.url2=jdbc:mysql://localhost:3306/piada
+db.user=SEU_USUARIO
+db.password=SUA_SENHA

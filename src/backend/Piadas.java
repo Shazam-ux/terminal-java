@@ -2,24 +2,35 @@ package backend;
 
 import java.sql.Connection;
 import java.sql.DriverManager;
-import java.sql.SQLException;
+import java.util.Properties;
+import java.io.FileInputStream;
 import java.sql.Statement;
 import java.sql.ResultSet;
 import java.util.Scanner;
 
 public class Piadas {
+    private static Properties props = new Properties();
+
+    static {
+        try {
+            props.load(new FileInputStream("db.properties"));
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+    }
+
     public static Connection connect() throws Exception {
         return DriverManager.getConnection(
-                "jdbc:mysql://localhost:3306/sugestao_piada",
-                "root",
-                "KauaDev0603$");
+                props.getProperty("db.url1"),
+                props.getProperty("db.user"),
+                props.getProperty("db.password"));
     }
 
     public static Connection conectar() throws Exception {
         return DriverManager.getConnection(
-                "jdbc:mysql://localhost:3306/piada",
-                "root",
-                "KauaDev0603$");
+                props.getProperty("db.url2"),
+                props.getProperty("db.user"),
+                props.getProperty("db.password"));
     }
 
     public static void nerd() {
